@@ -1,7 +1,7 @@
 ## Beispielhafter Aufbau der Json Datei
 ```json
 {
-  "szenarien": [
+  "scenarios": [
     {
       "startValues": [
         {
