@@ -55,11 +55,11 @@
 
 |Name| Wertebereich |
 |---|---|
-|Jump| 0 oder 1 |
-|Boost| 0 oder 1 |
-|Handbrake| 0 oder 1 |
-|Throttle| -1 bis 1 |
-|Steer| -1 bis 1 |
-|Pitch| -1 bis 1 |
-|Yaw| -1 bis 1 |
-|Roll| -1 bis 1 |
+|jump| 0 oder 1 |
+|boost| 0 oder 1 |
+|handbrake| 0 oder 1 |
+|throttle| -1 bis 1 |
+|steer| -1 bis 1 |
+|pitch| -1 bis 1 |
+|yaw| -1 bis 1 |
+|roll| -1 bis 1 |
