@@ -45,6 +45,8 @@
 ```
 
 ## Beschreibung
+Die Json beschreibt eine Reihe an Testszenarien, in welchem Ball und Auto initial mit bestimmten Werten versehen werden, und danach Inputs des Autos in "Actions" simuliert werden, welche eine bestimmte Zeit lang zusammen ausgeführt werden. Nach dieser Zeit wird die nächste Action der Liste ausgeführt, solange, bis alle Actions der Liste ausgeführt wurden. Dann terminiert das Szenario und das nächste Szenario der Liste wird ausgeführt.
+
 ### GameObjects
 |Name|
 |---|
