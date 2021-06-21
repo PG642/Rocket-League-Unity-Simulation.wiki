@@ -52,5 +52,8 @@
 |Jump|
 |Boost|
 |Handbrake|
+|Throttle|
 |Steer|
 |Pitch|
+|Yaw|
+|Roll|
