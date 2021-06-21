@@ -1,5 +1,6 @@
 ## Beispielhafter Aufbau der Json Datei
-`{
+```json
+{
   "szenarien": [
     {
       "startValues": [
@@ -40,7 +41,7 @@
       ]
     }
   ]
-}`
+}```
 
 ## Beschreibung
 ### Actions 
