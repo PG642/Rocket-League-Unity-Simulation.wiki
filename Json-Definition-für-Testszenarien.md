@@ -5,7 +5,7 @@ Die Json beschreibt eine Reihe an Testszenarien, in welchem Ball und Auto initia
 ```json
 {
   "time" : 0.0,
-  "name" : 0.0,
+  "name" : "string",
   "scenarios": [
     {
       "startValues": [
