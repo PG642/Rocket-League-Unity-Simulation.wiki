@@ -4,6 +4,8 @@ Die Json beschreibt eine Reihe an Testszenarien, in welchem Ball und Auto initia
 ## Beispielhafter Aufbau der Json Datei
 ```json
 {
+  "time" : 0.0,
+  "name" : 0.0,
   "scenarios": [
     {
       "startValues": [
