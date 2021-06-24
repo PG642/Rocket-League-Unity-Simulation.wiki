@@ -42,8 +42,6 @@ Die Json beschreibt eine Reihe an Testszenarien, in welchem Ball und Auto initia
             }
           ]
         }
-      ]
-    }
 }
 ```
 Die Koordinatenachsen und Einheitengrößen sind so wie in Roboleague zu setzen.
