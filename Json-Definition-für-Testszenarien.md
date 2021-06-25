@@ -66,3 +66,34 @@ Die Koordinatenachsen und Einheitengrößen sind so wie in Roboleague zu setzen.
 |pitch| -1 bis 1 |
 |yaw| -1 bis 1 |
 |roll| -1 bis 1 |
+
+## Logging
+Die folgenden Werte sollten für den Vergleich pro Tick geloggt werden:
+```json
+frames: [
+{
+    "time": 1.0,
+    "game_cars": [
+        {
+            "physics": {
+                "location": {"x": 0.0, "y": 0.0, "z": 0.0},
+                "rotation": {"pitch": 0.0, "yaw": 0.0, "roll": 0.0},
+                "velocity": {"x": 0.0, "y": 0.0, "z": 0.0},
+                "angular_velocity": {"x": 0.0, "y": 0.0, "z": 0.0}
+            },
+            "has_wheel_contact": true,
+            "jumped": false, --> Sprung gedrückt oder in der Luft ?
+            "boost": 0.0,
+        },
+    ],
+    "game_ball": {
+        "physics": {
+            "location": {"x": 0.0, "y": 0.0, "z": 0.0},
+            "rotation": {"pitch": 0.0, "yaw": 0.0, "roll": 0.0},
+            "velocity": {"x": 0.0, "y": 0.0, "z": 0.0},
+            "angular_velocity": {"x": 0.0, "y": 0.0, "z": 0.0}
+        },
+    },
+}
+]
+```
