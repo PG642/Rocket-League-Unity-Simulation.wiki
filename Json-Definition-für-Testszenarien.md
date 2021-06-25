@@ -6,6 +6,7 @@ Die Json beschreibt eine Reihe an Testszenarien, in welchem Ball und Auto initia
 {
   "time" : 0.0,
   "name" : "string",
+  "boostAmount": 0.0, // -1 no boost consumption
     {
       "startValues": [
         {
